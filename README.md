@@ -28,6 +28,13 @@
 | `placements/quickref-zh.md` | 帮忙设置的人 | 53 个常见 AI 的“规矩放哪儿”速查 |
 | `docs/testing.md` | 想核实数据的人 | 测试方法、结果，以及它做不到什么 |
 
+## 网页版（安装向导 + 自测 + 可安装 PWA）
+
+- 在线：<https://hitchcock-traveller.github.io/prompt-kit/>
+- 功能：选 AI 工具 → 一键复制安装文案 / 16 条规矩卡片与搜索 / 装完自测 3 题 / 效果与局限 / 遥感学习场景 5 题
+- 纯静态、无外部依赖、无 API key；可添加到主屏幕离线使用（Service Worker 缓存）
+- 源码就是本仓库根目录的 `index.html`、`manifest.webmanifest`、`sw.js`、`icon-*.png`（无构建步骤）
+
 ## 怎么装
 
 1. **能读文件夹的 AI**（编程类智能体）：把 `rules/AGENTS.md` 放进它每次开对话都会读的规则文件位置。
